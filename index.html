@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Birthday Card 💖</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= EASY GAME OVERLAY ================= -->
+<div id="gameOverlay">
+  <h1>🎮 Tap to Unlock 🎁</h1>
+  <p>Score 1 point to reveal your surprise</p>
+  <button id="unlockBtn">TAP ME</button>
+</div>
+
+<!-- ================= BIRTHDAY CONTENT ================= -->
+<div id="birthdayContent" class="hidden">
+
+  <!-- BACKGROUND VIDEO -->
+  <video id="bgVideo" autoplay muted loop playsinline>
+    <source src="bg.mp4" type="video/mp4">
+  </video>
+
+  <div class="overlay"></div>
+
+  <!-- SOUND BUTTON -->
+  <button id="soundBtn" onclick="enableSound()">🔊 Tap for sound</button>
+
+  <!-- TITLE -->
+  <h1 class="title">HAPPIEST 16TH BIRTHDAY<br>LUKAAAAAAA 🎂💖</h1>
+
+  <section class="book">
+
+    <!-- CARD 1 -->
+    <div class="card" onclick="flipCard(this)">
+      <div class="card-inner">
+        <div class="card-front">
+          <p>💌 Tap me</p>
+        </div>
+        <div class="card-back scroll big-text">
+          <p>
+            I love spending time with you—all the weird ahh reels we share with each other,
+            the random moments, and the laughter that comes with it. Happiest 16th birthday
+            to you. I’m really, really grateful to have you as my friend; it truly feels like
+            such a blessing. Thank you again. Take care and enjoy your day.<br><br>
+
+            I’m nothing more than a random ahh unc online, but it was genuinely so much fun
+            playing games with you, listening to songs together all day, and having those
+            endless random yapping sessions.<br><br>
+
+            May this thy birthday be filled with mirth and gentle joy.<br>
+            May laughter and light walk ever beside thee this coming year.<br>
+            God grant thee happiness this day and all the days that follow.<br><br>
+
+            With all my heart, I wish you a very happy birthday 🤍
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="card" onclick="flipCard(this)">
+      <div class="card-inner">
+        <div class="card-front">
+          <p>🎧 Tap me</p>
+        </div>
+        <div class="card-back">
+          <img src="spotify.jpeg" alt="Spotify">
+          <p>
+            This song reminds me of us.<br>
+            Of jamming to Laufey,<br>
+            random silence,<br>
+            and moments that felt soft 🌙
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="card" onclick="flipCard(this)">
+      <div class="card-inner">
+        <div class="card-front">
+          <p>🐾 Tap me</p>
+        </div>
+        <div class="card-back">
+          <img src="meowl.jpeg" alt="Cute">
+          <p>This is literally you energy 🫶</p>
+        </div>
+      </div>
+    </div>
+
+  </section>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
